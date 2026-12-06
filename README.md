@@ -7,12 +7,13 @@
   </a>
   
   <p><b>Crafting interfaces that feel clear, expressive, and intentional.</b></p>
+  <p>Soumik Halder, Design Engineer · <a href="https://soumik.design">soumik.design</a></p>
 </div>
 
 <h3 align="center"> ✧ Socials </h3>
 
 <p align="center"
-  <a href="https://twitter.com/emSoumik" target="_blank">
+  <a href="https://x.com/soumikkhalder" target="_blank">
     <img src="https://skillicons.dev/icons?i=twitter" width="40" height="40" alt="Twitter" />
   </a>
   &nbsp;
@@ -20,8 +21,8 @@
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" height="40" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://soumik.social" target="_blank">
-    <img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="Portfolio" />
+  <a href="https://soumik.design" target="_blank">
+    <img src="https://skillicons.dev/icons?i=vercel" width="40" height="40" alt="soumik.design, the portfolio of Soumik Halder" />
   </a>
   &nbsp;
   <a href="mailto:soumikhalder026@gmail.com">
